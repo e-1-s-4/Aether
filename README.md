@@ -158,14 +158,7 @@ GEMINI_API_KEY=your_api_key_here
 
 ## 📄 License
 
-© 2025 Aether Platform Inc. All rights reserved.
-
----
-
-## 🌐 Contact
-
-- **Website**: [aether.platform](https://aether.platform)
-- **Support**: support@aether.platform
+© 2026 Aether Platform Inc. All rights reserved.
 
 ---
 
